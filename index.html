@@ -1,0 +1,1541 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>旭聯合作顧問有限公司 | 專業管理 · 誠信代養 · 穩健獲利</title>
+  <meta name="description" content="旭聯合作顧問有限公司（旭聯合作畜牧顧問公司 / Zillion Cooperative Livestock Management Co., Ltd）以務實經營、誠信共好翻轉傳統養豬困境，提供專業代養管理、人才育成與環保合規解方。" />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Noto Sans TC & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              navy: '#163A70',
+              dark: '#0F2952',
+              lightNavy: '#235196',
+              green: '#58A636',
+              darkGreen: '#448528',
+              softGreen: '#EEF7EA',
+              bg: '#F8FAFC',
+            }
+          },
+          fontFamily: {
+            sans: ['"Noto Sans TC"', '"Inter"', 'system-ui', 'sans-serif'],
+            num: ['"Inter"', '"Noto Sans TC"', 'sans-serif'],
+          },
+          boxShadow: {
+            'soft': '0 10px 30px -5px rgba(22, 58, 112, 0.08)',
+            'card': '0 4px 20px -2px rgba(15, 41, 82, 0.06)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Noto Sans TC', 'Inter', sans-serif;
+      background-color: #F8FAFC;
+      color: #1E293B;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+      font-family: 'Inter', 'Noto Sans TC', sans-serif;
+    }
+    /* Subtle background grid pattern for Agri-tech feel */
+    .bg-agri-grid {
+      background-size: 32px 32px;
+      background-image: 
+        linear-gradient(to right, rgba(22, 58, 112, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(22, 58, 112, 0.04) 1px, transparent 1px);
+    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F1F5F9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94A3B8;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brand-green selection:text-white overflow-x-hidden">
+
+  <!-- =========================================================
+       1. 頂部導覽列 (Sticky Navbar)
+       ========================================================= -->
+  <header id="navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Logo SVG (重現簡報第1頁藍綠幾何 ZILLION 字標與中英文公司名稱) -->
+        <a href="#" class="flex items-center gap-3 group focus:outline-none" aria-label="旭聯合作顧問有限公司首頁">
+          <div class="flex flex-col">
+            <!-- Custom Geometric ZILLION SVG -->
+            <svg class="h-8 sm:h-9 w-auto" viewBox="0 0 340 62" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Z -->
+              <path d="M4 8H42C47 8 49 13 46 17L18 46H47V54H8C3 54 1 49 4 45L32 16H4V8Z" fill="#163A70"/>
+              <path d="M42 8C47 8 49 13 46 17L32 31L26 25L40 11L42 8Z" fill="#0F2952"/>
+              <!-- I (Green top accent) -->
+              <path d="M58 8H68C71 8 73 10 73 13V17H58V8Z" fill="#58A636"/>
+              <path d="M64 17H73V46C73 51 76 54 80 54H68C65 54 64 52 64 49V17Z" fill="#163A70"/>
+              <!-- L -->
+              <path d="M90 8H99C102 8 104 10 104 13V46H118V54H95C91 54 90 52 90 49V8Z" fill="#163A70"/>
+              <path d="M90 8H99C102 8 104 10 104 13V18H90V8Z" fill="#0F2952"/>
+              <!-- L -->
+              <path d="M128 8H137C140 8 142 10 142 13V46H156V54H133C129 54 128 52 128 49V8Z" fill="#163A70"/>
+              <path d="M128 8H137C140 8 142 10 142 13V18H128V8Z" fill="#0F2952"/>
+              <!-- I (Green top accent) -->
+              <path d="M166 8H176C179 8 181 10 181 13V17H166V8Z" fill="#58A636"/>
+              <path d="M172 17H181V46C181 51 184 54 188 54H176C173 54 172 52 172 49V17Z" fill="#163A70"/>
+              <!-- O (Blue + Green dynamic curve) -->
+              <path d="M222 7C241 7 254 18 254 31C254 44 241 55 222 55C203 55 190 44 190 31C190 18 203 7 222 7ZM222 15C209 15 200 22 200 31C200 40 209 47 222 47C235 47 244 40 244 31C244 22 235 15 222 15Z" fill="#163A70"/>
+              <path d="M253.5 34C251.5 46 239 55 222 55C216 55 211 54 207 52C213 53 221 52 231 47C241 42 249 36 253.5 34Z" fill="#58A636"/>
+              <path d="M190.5 28C192.5 16 205 7 222 7C228 7 233 8 237 10C231 9 223 10 213 15C203 20 195 26 190.5 28Z" fill="#0F2952"/>
+              <!-- N -->
+              <path d="M266 13C266 10 268 8 271 8H277C280 8 282 10 284 13L304 42V8H314V49C314 52 312 54 309 54H303C300 54 298 52 296 49L276 20V54H266V13Z" fill="#163A70"/>
+            </svg>
+            <div class="flex items-center gap-2 -mt-0.5">
+              <span class="text-sm sm:text-base font-bold tracking-wider text-brand-navy">旭聯合作顧問有限公司</span>
+              <span class="hidden md:inline-block text-[11px] font-medium text-slate-500 border-l border-slate-300 pl-2">Zillion Cooperative Livestock Management</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center space-x-7 text-[15px] font-medium text-slate-700">
+          <a href="#core-values" class="hover:text-brand-navy transition-colors py-2">核心價值</a>
+          <a href="#industry-solutions" class="hover:text-brand-navy transition-colors py-2">產業解方</a>
+          <a href="#field-data" class="hover:text-brand-navy transition-colors py-2">現場與數據實證</a>
+          <a href="#team" class="hover:text-brand-navy transition-colors py-2">創辦人與專家團隊</a>
+          <a href="#process" class="hover:text-brand-navy transition-colors py-2">合作流程</a>
+        </nav>
+
+        <!-- Right CTA & Mobile Menu Toggle -->
+        <div class="flex items-center gap-3">
+          <a href="#contact-section" class="inline-flex items-center gap-2 bg-brand-navy hover:bg-brand-dark text-white text-sm sm:text-[15px] font-semibold px-4 sm:px-5 py-2.5 rounded-xl shadow-sm hover:shadow transition-all">
+            <i data-lucide="calendar-check" class="w-4 h-4 text-brand-green"></i>
+            <span>預約實地場勘</span>
+          </a>
+          <button id="mobile-menu-btn" type="button" class="lg:hidden p-2.5 rounded-xl text-slate-600 hover:bg-slate-100 focus:outline-none" aria-label="開啟選單">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+      <a href="#core-values" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-navy">核心價值</a>
+      <a href="#industry-solutions" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-navy">產業解方</a>
+      <a href="#field-data" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-navy">現場與數據實證</a>
+      <a href="#team" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-navy">創辦人與專家團隊</a>
+      <a href="#process" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-navy">合作流程</a>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       2. 首屏主視覺 (Hero Section)
+       ========================================================= -->
+  <section class="relative bg-agri-grid pt-12 pb-20 lg:pt-20 lg:pb-28 overflow-hidden border-b border-slate-200/70">
+    <!-- Subtle Decorative Ambient Shapes -->
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-brand-green/10 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute top-1/2 -left-24 w-80 h-80 bg-brand-navy/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        
+        <!-- Left Content -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white border border-brand-green/30 shadow-xs">
+            <span class="w-2 h-2 rounded-full bg-brand-green animate-pulse"></span>
+            <span class="text-xs sm:text-sm font-bold tracking-wider text-brand-navy">專業管理 · 誠信代養 · 穩健獲利</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-4xl lg:text-[46px] font-black text-brand-dark leading-[1.2] tracking-tight">
+            務實經營，誠信共好<br />
+            <span class="text-brand-navy">翻轉傳統養豬困境</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+            傳統養豬業不缺經驗，缺的是被信任的制度與願意深耕現場的年輕人。旭聯不講空洞理論，以科學化管理、留任畜牧獸醫本科人才與白紙黑字的透明制度，為場主守住環保底線、創造穩健代養收益。
+          </p>
+
+          <!-- Dual CTAs -->
+          <div class="flex flex-col sm:flex-row gap-4 pt-2">
+            <a href="#process" class="inline-flex items-center justify-center gap-2.5 bg-brand-navy hover:bg-brand-dark text-white font-bold px-7 py-4 rounded-2xl shadow-soft transition-all text-base">
+              <span>了解代養合作模式</span>
+              <i data-lucide="arrow-right" class="w-5 h-5 text-brand-green"></i>
+            </a>
+            <a href="#data-dashboard" class="inline-flex items-center justify-center gap-2.5 bg-white hover:bg-slate-50 text-brand-navy border-2 border-brand-navy/15 hover:border-brand-navy/40 font-bold px-7 py-4 rounded-2xl transition-all text-base">
+              <i data-lucide="bar-chart-3" class="w-5 h-5 text-brand-green"></i>
+              <span>檢視真實育成數據</span>
+            </a>
+          </div>
+
+          <!-- Trust Pills -->
+          <div class="pt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-500 font-medium">
+            <div class="flex items-center gap-1.5">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-green"></i>
+              <span>代養豬場務實經營提案</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-green"></i>
+              <span>畜牧獸醫本科團隊駐場</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-green"></i>
+              <span>每日原始報表白紙黑字</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Metric Cards (Dashboard Style) -->
+        <div class="lg:col-span-5">
+          <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-soft border border-slate-200/80 relative">
+            <div class="flex items-center justify-between pb-5 mb-6 border-b border-slate-100">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-green">ZILLION PERFORMANCE</span>
+                <h2 class="text-lg font-bold text-brand-dark mt-0.5">旭聯實績與管理指標</h2>
+              </div>
+              <span class="px-3 py-1 rounded-lg bg-brand-softGreen text-brand-darkGreen text-xs font-bold">
+                數據連貫可追溯
+              </span>
+            </div>
+
+            <div class="space-y-4">
+              <!-- Stat Card 1 -->
+              <div class="p-4 sm:p-5 rounded-2xl bg-slate-50 border border-slate-100 flex items-start gap-4 hover:border-brand-navy/20 transition-colors">
+                <div class="w-12 h-12 rounded-xl bg-brand-navy text-white flex items-center justify-center shrink-0">
+                  <i data-lucide="award" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <div class="flex items-baseline gap-2">
+                    <span class="text-2xl sm:text-3xl font-extrabold text-brand-navy tabular-nums">20</span>
+                    <span class="text-sm font-bold text-brand-navy">年</span>
+                    <span class="text-xs font-semibold text-brand-green bg-brand-softGreen px-2 py-0.5 rounded">現場 × 學術雙棲</span>
+                  </div>
+                  <p class="text-sm font-bold text-slate-800 mt-1">創辦人深耕養豬醫學與牧場管理</p>
+                  <p class="text-xs text-slate-500 mt-0.5">從農科院 SPF 技術員、場長到屏科大講師級研究員</p>
+                </div>
+              </div>
+
+              <!-- Stat Card 2 -->
+              <div class="p-4 sm:p-5 rounded-2xl bg-brand-softGreen/60 border border-brand-green/20 flex items-start gap-4">
+                <div class="w-12 h-12 rounded-xl bg-brand-green text-white flex items-center justify-center shrink-0">
+                  <i data-lucide="trending-up" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <div class="flex items-baseline gap-1.5 flex-wrap">
+                    <span class="text-2xl sm:text-3xl font-extrabold text-brand-dark tabular-nums">92.72%</span>
+                    <span class="text-slate-400 font-bold">~</span>
+                    <span class="text-2xl sm:text-3xl font-extrabold text-brand-darkGreen tabular-nums">95.21%</span>
+                  </div>
+                  <p class="text-sm font-bold text-slate-800 mt-1">年度批次平均育成率真實戰績</p>
+                  <p class="text-xs text-slate-600 mt-0.5">114年度 3,848 頭與 115年度 3,713 頭完整批次統計</p>
+                </div>
+              </div>
+
+              <!-- Stat Card 3 -->
+              <div class="p-4 sm:p-5 rounded-2xl bg-slate-50 border border-slate-100 flex items-start gap-4 hover:border-brand-navy/20 transition-colors">
+                <div class="w-12 h-12 rounded-xl bg-brand-lightNavy text-white flex items-center justify-center shrink-0">
+                  <i data-lucide="file-check-2" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <div class="flex items-baseline gap-2">
+                    <span class="text-2xl sm:text-3xl font-extrabold text-brand-navy tabular-nums">100%</span>
+                    <span class="text-xs font-semibold text-slate-600 bg-slate-200/70 px-2 py-0.5 rounded">白紙黑字留存</span>
+                  </div>
+                  <p class="text-sm font-bold text-slate-800 mt-1">每日原稿報表與磅單透明核對</p>
+                  <p class="text-xs text-slate-500 mt-0.5">群組即時回報餵料、死淘與疫苗，進出磅單逐筆結算</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       3. 核心價值與產業痛點對照 (Core Values & Industry Crisis)
+       ========================================================= -->
+  <section id="core-values" class="py-20 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs sm:text-sm font-bold tracking-widest text-brand-green uppercase">CORE VALUES</span>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-brand-dark mt-2">
+          成立初衷：以誠信創造幸福的職場文化
+        </h2>
+        <p class="text-slate-600 mt-4 text-base sm:text-lg">
+          傳統養豬業不缺經驗，缺的是被信任的制度與願意深耕現場的年輕人。旭聯透過三大核心支柱，建立場主與團隊共贏的現代畜牧生態。
+        </p>
+      </div>
+
+      <!-- 3 Core Value Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Value 01 -->
+        <div class="group bg-slate-50 hover:bg-white rounded-3xl p-8 border border-slate-200/80 hover:border-brand-navy/30 shadow-xs hover:shadow-soft transition-all duration-300">
+          <div class="flex items-center justify-between mb-6">
+            <span class="text-sm font-extrabold text-brand-green tracking-wider tabular-nums">01 / 誠信透明</span>
+            <div class="w-12 h-12 rounded-2xl bg-brand-navy/10 text-brand-navy group-hover:bg-brand-navy group-hover:text-white flex items-center justify-center transition-colors">
+              <i data-lucide="shield-check" class="w-6 h-6"></i>
+            </div>
+          </div>
+          <h3 class="text-xl font-bold text-brand-dark mb-3">誠信共好文化</h3>
+          <p class="text-slate-600 leading-relaxed text-[15px]">
+            帳目與飼養數據全面公開透明，每一筆進出皆有據可查，對現場同仁真誠、對委託場主絕對負責。
+          </p>
+        </div>
+
+        <!-- Value 02 -->
+        <div class="group bg-slate-50 hover:bg-white rounded-3xl p-8 border border-slate-200/80 hover:border-brand-green/40 shadow-xs hover:shadow-soft transition-all duration-300">
+          <div class="flex items-center justify-between mb-6">
+            <span class="text-sm font-extrabold text-brand-green tracking-wider tabular-nums">02 / 人才育成</span>
+            <div class="w-12 h-12 rounded-2xl bg-brand-green/15 text-brand-darkGreen group-hover:bg-brand-green group-hover:text-white flex items-center justify-center transition-colors">
+              <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+            </div>
+          </div>
+          <h3 class="text-xl font-bold text-brand-dark mb-3">留住本科人才</h3>
+          <p class="text-slate-600 leading-relaxed text-[15px]">
+            給予大專畜牧獸醫畢業生具競爭力的待遇、安全的作業規範與受尊重的專業環境，打破傳統斷層。
+          </p>
+        </div>
+
+        <!-- Value 03 -->
+        <div class="group bg-slate-50 hover:bg-white rounded-3xl p-8 border border-slate-200/80 hover:border-brand-navy/30 shadow-xs hover:shadow-soft transition-all duration-300">
+          <div class="flex items-center justify-between mb-6">
+            <span class="text-sm font-extrabold text-brand-green tracking-wider tabular-nums">03 / 技術轉型</span>
+            <div class="w-12 h-12 rounded-2xl bg-brand-navy/10 text-brand-navy group-hover:bg-brand-navy group-hover:text-white flex items-center justify-center transition-colors">
+              <i data-lucide="cpu" class="w-6 h-6"></i>
+            </div>
+          </div>
+          <h3 class="text-xl font-bold text-brand-dark mb-3">擺脫低薪勞力</h3>
+          <p class="text-slate-600 leading-relaxed text-[15px]">
+            以科學化管理、精準數據與標準化流程取代盲目高工時苦力，讓畜牧從勞力活昇華為現代專業。
+          </p>
+        </div>
+      </div>
+
+      <!-- Industry Crisis vs Zillion Pragmatic Solutions -->
+      <div id="industry-solutions" class="mt-24 pt-16 border-t border-slate-200">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-10 gap-6">
+          <div>
+            <span class="text-xs sm:text-sm font-bold tracking-widest text-brand-green uppercase">INDUSTRY CRISIS &amp; SOLUTIONS</span>
+            <h2 class="text-2xl sm:text-3xl font-black text-brand-dark mt-2">
+              直面台灣養豬兩大生存危機，提出務實解方
+            </h2>
+            <p class="text-slate-600 mt-2 text-base">
+              傳統家庭式與老舊牧場正面臨轉型陣痛，單打獨鬥已難以抵禦外在環境的嚴峻考驗。
+            </p>
+          </div>
+
+          <!-- Interactive Crisis Switcher -->
+          <div class="inline-flex p-1.5 bg-slate-100 rounded-2xl border border-slate-200 self-start">
+            <button type="button" onclick="switchCrisis('crisis1')" id="btn-crisis1" class="crisis-tab-btn px-5 py-2.5 rounded-xl text-sm font-bold transition-all bg-brand-navy text-white shadow-xs">
+              CRISIS 01｜缺工與人才斷層
+            </button>
+            <button type="button" onclick="switchCrisis('crisis2')" id="btn-crisis2" class="crisis-tab-btn px-5 py-2.5 rounded-xl text-sm font-bold transition-all text-slate-600 hover:text-brand-navy">
+              CRISIS 02｜環保與鄰里壓力
+            </button>
+          </div>
+        </div>
+
+        <!-- Tab Content 1: Crisis 01 -> Talent Solution -->
+        <div id="panel-crisis1" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+          <!-- Left: Pain Points -->
+          <div class="lg:col-span-5 bg-rose-50/70 border border-rose-200/80 rounded-3xl p-7 sm:p-8 flex flex-col justify-between">
+            <div>
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-rose-100 text-rose-800 text-xs font-extrabold tracking-wider mb-4">
+                <i data-lucide="alert-triangle" class="w-4 h-4"></i>
+                <span>CRISIS 01 · 產業痛點現況</span>
+              </div>
+              <h3 class="text-2xl font-bold text-slate-900 mb-6">嚴重缺工與人才斷層</h3>
+              
+              <ul class="space-y-5">
+                <li class="flex items-start gap-3.5">
+                  <span class="w-6 h-6 rounded-full bg-rose-200 text-rose-800 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">1</span>
+                  <div>
+                    <h4 class="font-bold text-slate-900">現場人力老化</h4>
+                    <p class="text-sm text-slate-600 mt-1">基層勞力招募極度困難，老員工體力透支後無人接手。</p>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3.5">
+                  <span class="w-6 h-6 rounded-full bg-rose-200 text-rose-800 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">2</span>
+                  <div>
+                    <h4 class="font-bold text-slate-900">青年人才卻步</h4>
+                    <p class="text-sm text-slate-600 mt-1">畜牧獸醫本科畢業生因薪資低、勞力粗重，多數轉行他業。</p>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3.5">
+                  <span class="w-6 h-6 rounded-full bg-rose-200 text-rose-800 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">3</span>
+                  <div>
+                    <h4 class="font-bold text-slate-900">缺乏制度保障</h4>
+                    <p class="text-sm text-slate-600 mt-1">無穩定輪休機制與透明升遷路徑，有心投入的新人留不住。</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="mt-8 pt-4 border-t border-rose-200/60 text-xs font-semibold text-rose-800">
+              傳統牧場困境：一人請假全場癱瘓，場主被迫親自下場救火。
+            </div>
+          </div>
+
+          <!-- Right: Zillion Solution -->
+          <div class="lg:col-span-7 bg-brand-navy text-white rounded-3xl p-7 sm:p-9 shadow-soft relative overflow-hidden">
+            <div class="absolute right-0 bottom-0 opacity-5 pointer-events-none">
+              <i data-lucide="users" class="w-64 h-64"></i>
+            </div>
+            <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-lg bg-brand-green text-white text-xs font-extrabold tracking-wider mb-4">
+              <i data-lucide="check-circle" class="w-4 h-4"></i>
+              <span>旭聯務實解方 · 團隊育成制度</span>
+            </div>
+            <h3 class="text-2xl font-bold mb-2">打破低薪勞力印象，留住本科好人才</h3>
+            <p class="text-blue-100 text-sm mb-7">唯有穩定的專業現場團隊，才能保證代養成績穩定與牧場資產安全。</p>
+
+            <div class="space-y-4 relative z-10">
+              <div class="bg-white/10 backdrop-blur-xs border border-white/15 rounded-2xl p-5">
+                <div class="flex items-center gap-3 mb-1.5">
+                  <span class="text-brand-green font-black text-lg tabular-nums">01</span>
+                  <h4 class="font-bold text-lg">合理薪資與績效分紅</h4>
+                </div>
+                <p class="text-sm text-blue-100 leading-relaxed pl-8">
+                  告別傳統死薪水模式，將現場<strong class="text-white">離乳成活率、出欄重與換肉率</strong>等實際育成成績，直接轉化為團隊績效分紅，讓付出得到對等回饋。
+                </p>
+              </div>
+
+              <div class="bg-white/10 backdrop-blur-xs border border-white/15 rounded-2xl p-5">
+                <div class="flex items-center gap-3 mb-1.5">
+                  <span class="text-brand-green font-black text-lg tabular-nums">02</span>
+                  <h4 class="font-bold text-lg">正常輪休與分工制度</h4>
+                </div>
+                <p class="text-sm text-blue-100 leading-relaxed pl-8">
+                  建立專業團隊互援排班機制，落實定期排休與代理人制度，告別全年無休的過勞環境，讓現場夥伴兼顧專業與生活品質。
+                </p>
+              </div>
+
+              <div class="bg-white/10 backdrop-blur-xs border border-white/15 rounded-2xl p-5">
+                <div class="flex items-center gap-3 mb-1.5">
+                  <span class="text-brand-green font-black text-lg tabular-nums">03</span>
+                  <h4 class="font-bold text-lg">專業技術成長路徑</h4>
+                </div>
+                <p class="text-sm text-blue-100 leading-relaxed pl-8">
+                  由資深獸醫與畜牧專家手把手帶領，從現場基層到儲備場長，規劃清晰的職涯技術進階地圖，讓青年在畜牧業看見未來。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab Content 2: Crisis 02 -> Environmental Solution -->
+        <div id="panel-crisis2" class="hidden grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+          <!-- Left: Pain Points -->
+          <div class="lg:col-span-5 bg-amber-50/80 border border-amber-200/80 rounded-3xl p-7 sm:p-8 flex flex-col justify-between">
+            <div>
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-amber-100 text-amber-900 text-xs font-extrabold tracking-wider mb-4">
+                <i data-lucide="alert-octagon" class="w-4 h-4"></i>
+                <span>CRISIS 02 · 產業痛點現況</span>
+              </div>
+              <h3 class="text-2xl font-bold text-slate-900 mb-6">日趨嚴格的環保壓力</h3>
+              
+              <ul class="space-y-5">
+                <li class="flex items-start gap-3.5">
+                  <span class="w-6 h-6 rounded-full bg-amber-200 text-amber-900 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">1</span>
+                  <div>
+                    <h4 class="font-bold text-slate-900">放流水標準加嚴</h4>
+                    <p class="text-sm text-slate-600 mt-1">檢驗頻率與門檻逐年提高，違規面臨巨額罰鍰甚至停業。</p>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3.5">
+                  <span class="w-6 h-6 rounded-full bg-amber-200 text-amber-900 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">2</span>
+                  <div>
+                    <h4 class="font-bold text-slate-900">鄰里陳情抗議</h4>
+                    <p class="text-sm text-slate-600 mt-1">社區環保意識抬頭，異味、噪音與蒼蠅引發強烈反彈。</p>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3.5">
+                  <span class="w-6 h-6 rounded-full bg-amber-200 text-amber-900 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">3</span>
+                  <div>
+                    <h4 class="font-bold text-slate-900">缺乏專人維護</h4>
+                    <p class="text-sm text-slate-600 mt-1">老舊廢水三段式處理設施缺乏專業調校，操作容易失準。</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="mt-8 pt-4 border-t border-amber-200/70 text-xs font-semibold text-amber-900">
+              環保過不了關，一切經營都是空談。
+            </div>
+          </div>
+
+          <!-- Right: Zillion Solution -->
+          <div class="lg:col-span-7 bg-brand-dark text-white rounded-3xl p-7 sm:p-9 shadow-soft relative overflow-hidden">
+            <div class="absolute right-0 bottom-0 opacity-5 pointer-events-none">
+              <i data-lucide="sprout" class="w-64 h-64"></i>
+            </div>
+            <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-lg bg-brand-green text-white text-xs font-extrabold tracking-wider mb-4">
+              <i data-lucide="shield" class="w-4 h-4"></i>
+              <span>旭聯務實解方 · 守住牧場永續底線</span>
+            </div>
+            <h3 class="text-2xl font-bold mb-2">嚴格把關環保操作，守住牧場永續底線</h3>
+            <p class="text-blue-100 text-sm mb-7">旭聯將環保巡查列入每日現場必檢清單，專人專責落實。</p>
+
+            <div class="space-y-4 relative z-10">
+              <div class="bg-white/10 backdrop-blur-xs border border-white/15 rounded-2xl p-5">
+                <div class="flex items-center gap-3 mb-1.5">
+                  <span class="px-2.5 py-0.5 rounded bg-brand-green text-white text-xs font-bold">監控放流</span>
+                  <h4 class="font-bold text-lg">專人巡檢廢水處理</h4>
+                </div>
+                <p class="text-sm text-blue-100 leading-relaxed">
+                  每日專責記錄曝氣池溶氧、沉澱池污泥抽除狀況與放流水水質，確保每滴放流水符合法規標準，遠離罰鍰風險。
+                </p>
+              </div>
+
+              <div class="bg-white/10 backdrop-blur-xs border border-white/15 rounded-2xl p-5">
+                <div class="flex items-center gap-3 mb-1.5">
+                  <span class="px-2.5 py-0.5 rounded bg-brand-green text-white text-xs font-bold">源頭管理</span>
+                  <h4 class="font-bold text-lg">源頭減廢與除臭</h4>
+                </div>
+                <p class="text-sm text-blue-100 leading-relaxed">
+                  落實豬舍乾濕分離作業，減少沖洗用水量；導入益生菌飼料添加與生物除臭劑噴霧，大幅降低場區異味，和諧鄰里關係。
+                </p>
+              </div>
+
+              <div class="bg-white/10 backdrop-blur-xs border border-white/15 rounded-2xl p-5">
+                <div class="flex items-center gap-3 mb-1.5">
+                  <span class="px-2.5 py-0.5 rounded bg-brand-green text-white text-xs font-bold">法規備查</span>
+                  <h4 class="font-bold text-lg">法規申報合規管理</h4>
+                </div>
+                <p class="text-sm text-blue-100 leading-relaxed">
+                  每日操作紀錄白紙黑字建檔留存，完整保存水電與污泥清運紀錄，定期主動落實各項申報，從容應對主管機關突擊稽查。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       4. 現場基本功與真實數據實證 (Field Execution & Transparent Data)
+       ========================================================= -->
+  <section id="field-data" class="py-20 lg:py-24 bg-slate-50 border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Part A: 4 Steps of Field Execution -->
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs sm:text-sm font-bold tracking-widest text-brand-green uppercase">DAILY FIELD DISCIPLINE</span>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-brand-dark mt-2">
+          不靠花俏口號，只做紮實的現場基本功
+        </h2>
+        <p class="text-slate-600 mt-3 text-base sm:text-lg">
+          養豬的利潤在細節裡，旭聯的專業展現在每一天不打折的日常操作。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-20">
+        <!-- STEP 01 -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/80 shadow-card hover:-translate-y-1 transition-transform">
+          <div class="flex items-center justify-between mb-5">
+            <span class="px-3 py-1 rounded-full bg-brand-navy text-white text-xs font-extrabold tracking-wider tabular-nums">STEP 01</span>
+            <i data-lucide="shield-alert" class="w-6 h-6 text-brand-green"></i>
+          </div>
+          <h3 class="text-lg font-bold text-brand-dark mb-2.5">落實生物安全</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            人員進場洗澡、更衣、換鞋；外來車輛高壓消毒、停等靜置，嚴防疫病傳播。
+          </p>
+        </div>
+
+        <!-- STEP 02 -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/80 shadow-card hover:-translate-y-1 transition-transform">
+          <div class="flex items-center justify-between mb-5">
+            <span class="px-3 py-1 rounded-full bg-brand-navy text-white text-xs font-extrabold tracking-wider tabular-nums">STEP 02</span>
+            <i data-lucide="sparkles" class="w-6 h-6 text-brand-green"></i>
+          </div>
+          <h3 class="text-lg font-bold text-brand-dark mb-2.5">統進統出徹底清消</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            每批肉豬出欄後空欄清洗、泡沫消毒、乾燥靜置再進豬，杜絕批次間病原交叉感染。
+          </p>
+        </div>
+
+        <!-- STEP 03 -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/80 shadow-card hover:-translate-y-1 transition-transform">
+          <div class="flex items-center justify-between mb-5">
+            <span class="px-3 py-1 rounded-full bg-brand-navy text-white text-xs font-extrabold tracking-wider tabular-nums">STEP 03</span>
+            <i data-lucide="eye" class="w-6 h-6 text-brand-green"></i>
+          </div>
+          <h3 class="text-lg font-bold text-brand-dark mb-2.5">每天早晚細心巡欄</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            早晚各一次逐欄觀察精神、呼吸與採食，及早發現病弱豬隻，隔離投藥與特別照護。
+          </p>
+        </div>
+
+        <!-- STEP 04 -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/80 shadow-card hover:-translate-y-1 transition-transform">
+          <div class="flex items-center justify-between mb-5">
+            <span class="px-3 py-1 rounded-full bg-brand-navy text-white text-xs font-extrabold tracking-wider tabular-nums">STEP 04</span>
+            <i data-lucide="scale" class="w-6 h-6 text-brand-green"></i>
+          </div>
+          <h3 class="text-lg font-bold text-brand-dark mb-2.5">減少飼料拋灑浪費</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            依生長週齡每日調整料槽開度，維持乾淨無霉料，杜絕浪費，精準控制換肉率。
+          </p>
+        </div>
+      </div>
+
+      <!-- Part B: Transparent Proof & Interactive Batch Production Data -->
+      <div id="data-dashboard" class="bg-white rounded-3xl p-6 sm:p-10 lg:p-12 border border-slate-200 shadow-soft">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pb-8 border-b border-slate-100">
+          <div>
+            <div class="inline-flex items-center gap-2 text-brand-green font-bold text-xs sm:text-sm tracking-wider uppercase mb-1">
+              <i data-lucide="file-spreadsheet" class="w-4 h-4"></i>
+              <span>TRANSPARENT RECORDS &amp; RESULTS</span>
+            </div>
+            <h3 class="text-2xl sm:text-3xl font-black text-brand-dark">
+              誠信為本：每天的紀錄，白紙黑字
+            </h3>
+            <p class="text-slate-600 text-sm sm:text-base mt-1">
+              手寫原始日報表留存 + PigCHAMP 數據系統追蹤，週週回報生產成果，數據連貫可追溯。
+            </p>
+          </div>
+
+          <!-- 3 Transparency Pillars Pills -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 lg:max-w-xl w-full">
+            <div class="bg-slate-50 border border-slate-200/80 rounded-2xl p-3.5">
+              <div class="flex items-center gap-2 text-brand-navy font-bold text-sm">
+                <i data-lucide="pen-tool" class="w-4 h-4 text-brand-green shrink-0"></i>
+                <span>手寫原始日報表</span>
+              </div>
+              <p class="text-xs text-slate-500 mt-1">原稿即時留存，不事後作假</p>
+            </div>
+            <div class="bg-slate-50 border border-slate-200/80 rounded-2xl p-3.5">
+              <div class="flex items-center gap-2 text-brand-navy font-bold text-sm">
+                <i data-lucide="message-square-check" class="w-4 h-4 text-brand-green shrink-0"></i>
+                <span>每日群組即時回報</span>
+              </div>
+              <p class="text-xs text-slate-500 mt-1">餵料、死淘與異常天天看得到</p>
+            </div>
+            <div class="bg-slate-50 border border-slate-200/80 rounded-2xl p-3.5">
+              <div class="flex items-center gap-2 text-brand-navy font-bold text-sm">
+                <i data-lucide="receipt" class="w-4 h-4 text-brand-green shrink-0"></i>
+                <span>進出磅單逐筆核對</span>
+              </div>
+              <p class="text-xs text-slate-500 mt-1">批次結算憑單據清楚明白</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Annual KPI Comparison Summary Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 my-8">
+          <!-- 114年度總結 -->
+          <div class="rounded-2xl bg-slate-50 border border-slate-200 p-6 flex flex-col justify-between">
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-lg bg-brand-navy text-white text-xs font-bold">114 年度總結實績</span>
+              <span class="text-xs text-slate-500 font-medium">完整批次結算</span>
+            </div>
+            <div class="grid grid-cols-3 gap-4 text-center sm:text-left">
+              <div>
+                <p class="text-xs text-slate-500">離乳總數</p>
+                <p class="text-xl sm:text-2xl font-extrabold text-brand-dark tabular-nums mt-0.5">3,848 <span class="text-xs font-normal text-slate-500">頭</span></p>
+              </div>
+              <div>
+                <p class="text-xs text-slate-500">出售總重</p>
+                <p class="text-xl sm:text-2xl font-extrabold text-brand-dark tabular-nums mt-0.5">125,888 <span class="text-xs font-normal text-slate-500">kg</span></p>
+              </div>
+              <div>
+                <p class="text-xs text-slate-500">年度平均育成率</p>
+                <p class="text-xl sm:text-2xl font-extrabold text-brand-navy tabular-nums mt-0.5">92.72%</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 115年度總結 -->
+          <div class="rounded-2xl bg-brand-softGreen/70 border border-brand-green/30 p-6 flex flex-col justify-between">
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-lg bg-brand-green text-white text-xs font-bold">115 年度總結實績</span>
+              <span class="text-xs text-brand-darkGreen font-bold">育成率持續攀升 +2.49%</span>
+            </div>
+            <div class="grid grid-cols-3 gap-4 text-center sm:text-left">
+              <div>
+                <p class="text-xs text-slate-600">離乳總數</p>
+                <p class="text-xl sm:text-2xl font-extrabold text-brand-dark tabular-nums mt-0.5">3,713 <span class="text-xs font-normal text-slate-600">頭</span></p>
+              </div>
+              <div>
+                <p class="text-xs text-slate-600">離乳均重</p>
+                <p class="text-xl sm:text-2xl font-extrabold text-brand-dark tabular-nums mt-0.5">6.66 <span class="text-xs font-normal text-slate-600">kg</span></p>
+              </div>
+              <div>
+                <p class="text-xs text-slate-600">年度平均育成率</p>
+                <p class="text-xl sm:text-2xl font-extrabold text-brand-darkGreen tabular-nums mt-0.5">95.21%</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Filter Controls for Batch Table -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-brand-green"></span>
+            <h4 class="font-bold text-brand-dark text-base sm:text-lg">批次出欄頭數、均重與育成率統計明細</h4>
+          </div>
+          
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="生產數據篩選">
+            <button type="button" onclick="filterBatchData('all')" id="filter-all" class="batch-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brand-navy text-white transition-all">
+              全部代表批次
+            </button>
+            <button type="button" onclick="filterBatchData('114')" id="filter-114" class="batch-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-600 hover:bg-slate-200 transition-all">
+              114年度總結與明細
+            </button>
+            <button type="button" onclick="filterBatchData('115')" id="filter-115" class="batch-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-600 hover:bg-slate-200 transition-all">
+              115年度總結
+            </button>
+            <button type="button" onclick="filterBatchData('perfect')" id="filter-perfect" class="batch-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-600 hover:bg-slate-200 transition-all">
+              單批最高 100% 育成亮點
+            </button>
+          </div>
+        </div>
+
+        <!-- Responsive Data Table -->
+        <div class="overflow-x-auto rounded-2xl border border-slate-200">
+          <table class="w-full text-left border-collapse min-w-[680px]">
+            <thead>
+              <tr class="bg-slate-100/90 text-slate-700 text-xs sm:text-sm font-bold border-b border-slate-200">
+                <th class="py-3.5 px-4">年度 / 批次</th>
+                <th class="py-3.5 px-4">離乳總數 (頭)</th>
+                <th class="py-3.5 px-4">離乳均重 (kg)</th>
+                <th class="py-3.5 px-4">出售頭數 (頭)</th>
+                <th class="py-3.5 px-4">出售均重 (kg)</th>
+                <th class="py-3.5 px-4">育成率</th>
+                <th class="py-3.5 px-4">備註亮點</th>
+              </tr>
+            </thead>
+            <tbody id="batch-table-body" class="divide-y divide-slate-100 text-sm tabular-nums">
+              <!-- Populated by JavaScript for clean dynamic filtering -->
+            </tbody>
+          </table>
+        </div>
+        <p class="text-xs text-slate-400 mt-3 text-right">
+          * 資料來源：旭聯現場每日手寫原始日報表及 PigCHAMP 系統週報彙整（秉豐場實績紀錄）。
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       5. 場主合作價值 (Value for Farm Owners)
+       ========================================================= -->
+  <section class="py-20 lg:py-24 bg-brand-navy text-white relative overflow-hidden">
+    <!-- Decorative subtle circle -->
+    <div class="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-brand-green/15 blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs sm:text-sm font-bold tracking-widest text-brand-green uppercase">VALUE FOR FARM OWNERS</span>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black mt-2">
+          交給旭聯代養，場主能獲得什麼？
+        </h2>
+        <p class="text-blue-100 mt-3 text-base sm:text-lg">
+          專業的事交給專業團隊，讓場主從繁重的現場苦力與管理風險中解放。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- 01 -->
+        <div class="bg-white/10 backdrop-blur-xs border border-white/15 rounded-3xl p-7 hover:bg-white/15 transition-colors">
+          <div class="w-12 h-12 rounded-2xl bg-brand-green text-white font-black text-lg flex items-center justify-center mb-6 tabular-nums shadow-sm">
+            01
+          </div>
+          <h3 class="text-xl font-bold mb-3">徹底解決找人煩惱</h3>
+          <p class="text-sm text-blue-100 leading-relaxed">
+            由旭聯負責現場人員招募、培訓與留任，場主再也不用為了缺工發愁或四處拜託人幫忙。
+          </p>
+        </div>
+
+        <!-- 02 -->
+        <div class="bg-white/10 backdrop-blur-xs border border-white/15 rounded-3xl p-7 hover:bg-white/15 transition-colors">
+          <div class="w-12 h-12 rounded-2xl bg-brand-green text-white font-black text-lg flex items-center justify-center mb-6 tabular-nums shadow-sm">
+            02
+          </div>
+          <h3 class="text-xl font-bold mb-3">環保操作有人把關</h3>
+          <p class="text-sm text-blue-100 leading-relaxed">
+            專人每日維護廢水設施，嚴格監控水質與異味，降低違規被罰風險，讓牧場安心永續營運。
+          </p>
+        </div>
+
+        <!-- 03 -->
+        <div class="bg-white/10 backdrop-blur-xs border border-white/15 rounded-3xl p-7 hover:bg-white/15 transition-colors">
+          <div class="w-12 h-12 rounded-2xl bg-brand-green text-white font-black text-lg flex items-center justify-center mb-6 tabular-nums shadow-sm">
+            03
+          </div>
+          <h3 class="text-xl font-bold mb-3">設備妥善保養維護</h3>
+          <p class="text-sm text-blue-100 leading-relaxed">
+            專業團隊愛惜場主各項硬體資產，定期維護保養水電通風設備，有效延長豬舍使用年限。
+          </p>
+        </div>
+
+        <!-- 04 -->
+        <div class="bg-white/10 backdrop-blur-xs border border-white/15 rounded-3xl p-7 hover:bg-white/15 transition-colors">
+          <div class="w-12 h-12 rounded-2xl bg-brand-green text-white font-black text-lg flex items-center justify-center mb-6 tabular-nums shadow-sm">
+            04
+          </div>
+          <h3 class="text-xl font-bold mb-3">穩定合理的代養收益</h3>
+          <p class="text-sm text-blue-100 leading-relaxed">
+            不用每天從早到晚緊盯現場，依合約機制獲得踏實穩健的代養利潤，兼顧收益與悠閒生活。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       6. 創辦人背景與全方位專家團隊 (Founder & Expert Team)
+       ========================================================= -->
+  <section id="team" class="py-20 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Title -->
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs sm:text-sm font-bold tracking-widest text-brand-green uppercase">FOUNDER &amp; EXPERT TEAM</span>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-brand-dark mt-2">
+          學術理論 × 臨床獸醫 × 本科執行團隊
+        </h2>
+        <p class="text-slate-600 mt-3 text-base sm:text-lg">
+          每一位同仁各司其職，年輕、有衝勁、受過正規畜牧獸醫訓練，是牧場最堅實的後盾。
+        </p>
+      </div>
+
+      <!-- Founder Profile Card (游國政總經理) -->
+      <div class="bg-slate-50 rounded-3xl p-7 sm:p-10 lg:p-12 border border-slate-200/90 shadow-card mb-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+          
+          <!-- Left: Founder Badge & Summary -->
+          <div class="lg:col-span-4 space-y-5">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-brand-navy text-white text-xs font-bold tracking-wider">
+              <i data-lucide="user-check" class="w-4 h-4 text-brand-green"></i>
+              <span>創辦人暨總經理</span>
+            </div>
+            
+            <div>
+              <h3 class="text-3xl font-black text-brand-dark">游國政</h3>
+              <p class="text-brand-green font-bold text-base mt-1">從養豬技術員到豬學老師：20年現場與學術經驗</p>
+            </div>
+
+            <p class="text-sm text-slate-600 leading-relaxed">
+              深耕台灣養豬產業二十載，從最基層的 SPF 豬場技術員做起，歷任多家大型牧場場長、農科院生產醫學團隊輔導專員及國立屏東科技大學講師級研究員，將嚴謹科學管理帶入現場代養實務。
+            </p>
+
+            <!-- Education Box -->
+            <div class="bg-white rounded-2xl p-5 border border-slate-200/80">
+              <h4 class="text-sm font-bold text-brand-navy flex items-center gap-2 mb-3">
+                <i data-lucide="book-open" class="w-4 h-4 text-brand-green"></i>
+                <span>學術背景</span>
+              </h4>
+              <ul class="space-y-2.5 text-xs sm:text-sm text-slate-700">
+                <li class="flex items-start gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-brand-green mt-2 shrink-0"></span>
+                  <span>國立屏東科技大學 - 生物資源博士班 修業中</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-brand-navy mt-2 shrink-0"></span>
+                  <span>國立屏東科技大學 - 動物科學與畜產系 碩士班 畢業</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-brand-navy mt-2 shrink-0"></span>
+                  <span>國立宜蘭技術學院 - 五專部 畜產科 畢業</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Right: 20-Year Career Timeline -->
+          <div class="lg:col-span-8 bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/80">
+            <h4 class="text-base sm:text-lg font-bold text-brand-dark flex items-center gap-2 mb-6 pb-3 border-b border-slate-100">
+              <i data-lucide="briefcase" class="w-5 h-5 text-brand-green"></i>
+              <span>20年產學實戰經歷年表</span>
+            </h4>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <!-- Exp 1 -->
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="text-xs font-bold text-brand-green">學術研究與教學</span>
+                  <span class="text-xs font-extrabold text-brand-navy bg-brand-navy/10 px-2.5 py-0.5 rounded-full tabular-nums">5 年</span>
+                </div>
+                <h5 class="font-bold text-slate-900 text-sm sm:text-base">國立屏東科技大學</h5>
+                <p class="text-xs sm:text-sm text-slate-600 mt-0.5">動物科學與畜產系 講師級研究員</p>
+              </div>
+
+              <!-- Exp 2 -->
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="text-xs font-bold text-brand-green">大型商業牧場管理</span>
+                  <span class="text-xs font-extrabold text-brand-navy bg-brand-navy/10 px-2.5 py-0.5 rounded-full tabular-nums">2 年</span>
+                </div>
+                <h5 class="font-bold text-slate-900 text-sm sm:text-base">農生企業股份有限公司</h5>
+                <p class="text-xs sm:text-sm text-slate-600 mt-0.5">正育牧場 場長</p>
+              </div>
+
+              <!-- Exp 3 -->
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="text-xs font-bold text-brand-green">豬隻生產醫學輔導</span>
+                  <span class="text-xs font-extrabold text-brand-navy bg-brand-navy/10 px-2.5 py-0.5 rounded-full tabular-nums">2 年</span>
+                </div>
+                <h5 class="font-bold text-slate-900 text-sm sm:text-base">財團法人農業科技研究院</h5>
+                <p class="text-xs sm:text-sm text-slate-600 mt-0.5">豬隻生產醫學團隊 輔導專員</p>
+              </div>
+
+              <!-- Exp 4 -->
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="text-xs font-bold text-brand-green">跨場營運管理</span>
+                  <span class="text-xs font-extrabold text-brand-navy bg-brand-navy/10 px-2.5 py-0.5 rounded-full tabular-nums">2 年</span>
+                </div>
+                <h5 class="font-bold text-slate-900 text-sm sm:text-base">宏齡投資有限公司</h5>
+                <p class="text-xs sm:text-sm text-slate-600 mt-0.5">秀薇、松農牧場 場長</p>
+              </div>
+
+              <!-- Exp 5 & 6 -->
+              <div class="md:col-span-2 p-4 rounded-2xl bg-brand-softGreen/60 border border-brand-green/25">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="text-xs font-bold text-brand-darkGreen">無特定病原 (SPF) 核心育種基地</span>
+                  <span class="text-xs font-extrabold text-white bg-brand-green px-2.5 py-0.5 rounded-full tabular-nums">合計 9 年</span>
+                </div>
+                <h5 class="font-bold text-slate-900 text-sm sm:text-base">財團法人農業科技研究院</h5>
+                <p class="text-xs sm:text-sm text-slate-700 mt-0.5">SPF 豬場場長（5年） · SPF 豬場技術員（4年）—— 奠定高標準生物安全與防疫基本功</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Core Leadership Experts -->
+      <div class="mb-14">
+        <h3 class="text-xl font-bold text-brand-dark mb-6 flex items-center gap-2.5">
+          <span class="w-1.5 h-6 rounded-full bg-brand-green"></span>
+          <span>核心領航與技術專家陣容</span>
+        </h3>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Leader 1 -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-card hover:border-brand-navy/40 transition-colors">
+            <span class="inline-block px-2.5 py-1 rounded-md bg-brand-navy/10 text-brand-navy text-xs font-bold mb-3">營運統籌</span>
+            <h4 class="text-xl font-black text-slate-900">游國政 <span class="text-sm font-semibold text-slate-500">總經理</span></h4>
+            <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
+              統籌牧場營運策略、誠信代養合作與團隊育成。
+            </p>
+          </div>
+
+          <!-- Leader 2 -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-card hover:border-brand-navy/40 transition-colors">
+            <span class="inline-block px-2.5 py-1 rounded-md bg-brand-green/15 text-brand-darkGreen text-xs font-bold mb-3">獸醫防疫</span>
+            <h4 class="text-xl font-black text-slate-900">王玲芳 <span class="text-sm font-semibold text-slate-500">首席獸醫師</span></h4>
+            <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
+              主導全場生物安全、疫苗防疫計畫與豬群健康監控。
+            </p>
+          </div>
+
+          <!-- Leader 3 -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-card hover:border-brand-navy/40 transition-colors">
+            <span class="inline-block px-2.5 py-1 rounded-md bg-brand-navy/10 text-brand-navy text-xs font-bold mb-3">經營輔導</span>
+            <h4 class="text-xl font-black text-slate-900">林子軒 <span class="text-sm font-semibold text-slate-500">首席顧問</span></h4>
+            <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
+              規劃牧場經營優化、飼養制度建立與成本控管。
+            </p>
+          </div>
+
+          <!-- Leader 4 -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-card hover:border-brand-navy/40 transition-colors">
+            <span class="inline-block px-2.5 py-1 rounded-md bg-brand-green/15 text-brand-darkGreen text-xs font-bold mb-3">現場技術</span>
+            <h4 class="text-xl font-black text-slate-900">陳宥福 <span class="text-sm font-semibold text-slate-500">技術總監</span></h4>
+            <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
+              督導現場飼養技術標準化、環控調校與異常排除。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Field Technical Specialists & Core Execution Team -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Field Technical Specialists -->
+        <div class="lg:col-span-6 bg-slate-50 rounded-3xl p-7 border border-slate-200/80">
+          <h4 class="text-lg font-bold text-brand-dark mb-5 flex items-center gap-2">
+            <i data-lucide="wrench" class="w-5 h-5 text-brand-green"></i>
+            <span>現場技術專家群</span>
+          </h4>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="bg-white p-4 rounded-2xl border border-slate-200/70">
+              <p class="font-bold text-brand-navy text-base">鐘浩佑</p>
+              <p class="text-xs text-slate-600 mt-1">飼養流程督導、換肉率追蹤</p>
+            </div>
+            <div class="bg-white p-4 rounded-2xl border border-slate-200/70">
+              <p class="font-bold text-brand-navy text-base">賴怡君</p>
+              <p class="text-xs text-slate-600 mt-1">產房與保育期照護</p>
+            </div>
+            <div class="bg-white p-4 rounded-2xl border border-slate-200/70">
+              <p class="font-bold text-brand-navy text-base">周家慶</p>
+              <p class="text-xs text-slate-600 mt-1">豬舍環控、水電巡檢</p>
+            </div>
+            <div class="bg-white p-4 rounded-2xl border border-slate-200/70">
+              <p class="font-bold text-brand-navy text-base">黃曜浤</p>
+              <p class="text-xs text-slate-600 mt-1">廢水處理、環保合規、場區清消</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Core Execution & Data Team -->
+        <div class="lg:col-span-6 flex flex-col gap-6">
+          <div class="bg-slate-50 rounded-3xl p-7 border border-slate-200/80 flex-1">
+            <h4 class="text-lg font-bold text-brand-dark mb-3 flex items-center gap-2">
+              <i data-lucide="users-round" class="w-5 h-5 text-brand-green"></i>
+              <span>本科核心執行同仁</span>
+            </h4>
+            <div class="flex flex-wrap gap-2 mb-3">
+              <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-sm font-bold text-brand-navy">蓮足</span>
+              <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-sm font-bold text-brand-navy">偉豪</span>
+              <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-sm font-bold text-brand-navy">書峻</span>
+              <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-sm font-bold text-brand-navy">勖綸</span>
+              <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-sm font-bold text-brand-navy">冠宇</span>
+              <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-sm font-bold text-brand-navy">霆宇</span>
+            </div>
+            <p class="text-sm text-slate-600">
+              負責每日巡欄、精準餵料、生物安全管制與跨場輪休支援，年輕有衝勁、凝聚力強。
+            </p>
+          </div>
+
+          <div class="bg-brand-softGreen/60 rounded-3xl p-7 border border-brand-green/25">
+            <h4 class="text-lg font-bold text-brand-dark mb-2 flex items-center gap-2">
+              <i data-lucide="database" class="w-5 h-5 text-brand-darkGreen"></i>
+              <span>專業數據紀錄小組</span>
+            </h4>
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <span class="px-3 py-1 rounded-lg bg-white border border-brand-green/30 text-sm font-bold text-brand-darkGreen">蕭芷羚</span>
+              <span class="px-3 py-1 rounded-lg bg-white border border-brand-green/30 text-sm font-bold text-brand-darkGreen">張雲菁</span>
+            </div>
+            <p class="text-sm text-slate-700">
+              負責 PigCHAMP 紀錄輸入、週期追蹤與場主成績報告撰寫。
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       7. 四步驟合作流程與實地場勘預約 (4-Step Process & Contact CTA)
+       ========================================================= -->
+  <section id="process" class="py-20 lg:py-24 bg-slate-50 border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- 4-Step Collaboration Flow -->
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs sm:text-sm font-bold tracking-widest text-brand-green uppercase">COLLABORATION PROCESS</span>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-brand-dark mt-2">
+          坦誠溝通、穩健起步的四步驟合作流程
+        </h2>
+        <p class="text-slate-600 mt-3 text-base sm:text-lg">
+          按部就班、白紙黑字，從場勘到進豬，每一步驟皆透明可預期。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-24 relative">
+        <!-- Step 01 -->
+        <div class="bg-white rounded-3xl p-7 border border-slate-200 shadow-card relative">
+          <div class="flex items-center justify-between mb-4">
+            <span class="text-3xl font-black text-brand-navy/20 tabular-nums">01</span>
+            <div class="w-10 h-10 rounded-xl bg-brand-softGreen text-brand-darkGreen flex items-center justify-center">
+              <i data-lucide="clipboard-check" class="w-5 h-5"></i>
+            </div>
+          </div>
+          <h3 class="text-lg font-bold text-brand-dark mb-2">實地場勘與健檢</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            專家團隊親自到場，全面盤點豬舍硬體、通風設備、水電線路與廢水處理現況，找出潛在瓶頸。
+          </p>
+        </div>
+
+        <!-- Step 02 -->
+        <div class="bg-white rounded-3xl p-7 border border-slate-200 shadow-card relative">
+          <div class="flex items-center justify-between mb-4">
+            <span class="text-3xl font-black text-brand-navy/20 tabular-nums">02</span>
+            <div class="w-10 h-10 rounded-xl bg-brand-softGreen text-brand-darkGreen flex items-center justify-center">
+              <i data-lucide="file-signature" class="w-5 h-5"></i>
+            </div>
+          </div>
+          <h3 class="text-lg font-bold text-brand-dark mb-2">透明議約與修繕</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            白紙黑字釐清權責，議定合理代養費用、水電分攤與育成標準，並協助規劃必要之基礎設施修繕。
+          </p>
+        </div>
+
+        <!-- Step 03 -->
+        <div class="bg-white rounded-3xl p-7 border border-slate-200 shadow-card relative">
+          <div class="flex items-center justify-between mb-4">
+            <span class="text-3xl font-black text-brand-navy/20 tabular-nums">03</span>
+            <div class="w-10 h-10 rounded-xl bg-brand-softGreen text-brand-darkGreen flex items-center justify-center">
+              <i data-lucide="shield-plus" class="w-5 h-5"></i>
+            </div>
+          </div>
+          <h3 class="text-lg font-bold text-brand-dark mb-2">清消與團隊進駐</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            旭聯本科團隊正式派駐，全面啟動全場徹底清潔消毒、空欄乾燥靜置與生物安全防護演練。
+          </p>
+        </div>
+
+        <!-- Step 04 -->
+        <div class="bg-white rounded-3xl p-7 border border-slate-200 shadow-card relative">
+          <div class="flex items-center justify-between mb-4">
+            <span class="text-3xl font-black text-brand-navy/20 tabular-nums">04</span>
+            <div class="w-10 h-10 rounded-xl bg-brand-softGreen text-brand-darkGreen flex items-center justify-center">
+              <i data-lucide="handshake" class="w-5 h-5"></i>
+            </div>
+          </div>
+          <h3 class="text-lg font-bold text-brand-dark mb-2">進豬飼養與結算</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            健康豬隻依序入欄，每日群組報表連線回報，出欄時憑磅單逐筆核對，按批次誠信結算收益。
+          </p>
+        </div>
+      </div>
+
+      <!-- Contact & Interactive Site Visit Booking Section -->
+      <div id="contact-section" class="bg-white rounded-3xl border border-slate-200 shadow-soft overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          
+          <!-- Left: Company Info & Direct Call -->
+          <div class="lg:col-span-5 bg-brand-dark text-white p-8 sm:p-10 lg:p-12 flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-lg bg-brand-green text-white text-xs font-bold tracking-wider mb-4">
+                誠信踏實 · 展望共好
+              </span>
+              <h3 class="text-2xl sm:text-3xl font-black leading-snug">
+                讓養豬成為有尊嚴的專業
+              </h3>
+              <p class="text-blue-100 text-sm sm:text-base mt-4 leading-relaxed">
+                我們期待與您面對面交流，實地了解貴場需求，攜手打造永續共贏的現代牧場。
+              </p>
+
+              <div class="mt-8 space-y-5 pt-8 border-t border-white/15">
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0">
+                    <i data-lucide="building-2" class="w-5 h-5 text-brand-green"></i>
+                  </div>
+                  <div>
+                    <p class="text-xs text-blue-200">公司名稱</p>
+                    <p class="font-bold text-base">旭聯合作顧問有限公司</p>
+                    <p class="text-xs text-blue-300">Zillion Cooperative Livestock Management Co., Ltd</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0">
+                    <i data-lucide="map-pin" class="w-5 h-5 text-brand-green"></i>
+                  </div>
+                  <div>
+                    <p class="text-xs text-blue-200">服務據點地址</p>
+                    <p class="font-bold text-base">彰化縣員林市三橋里合作街114號1樓</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0">
+                    <i data-lucide="phone-call" class="w-5 h-5 text-brand-green"></i>
+                  </div>
+                  <div class="w-full">
+                    <p class="text-xs text-blue-200">聯絡專線（游國政 總經理）</p>
+                    <div class="flex flex-wrap items-center gap-3 mt-1">
+                      <a href="tel:0921099414" class="text-xl sm:text-2xl font-extrabold text-white hover:text-brand-green transition-colors tabular-nums">
+                        0921-099414
+                      </a>
+                      <button type="button" onclick="copyPhoneNumber()" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-white/15 hover:bg-white/25 text-xs font-semibold transition-colors">
+                        <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                        <span id="copy-btn-text">複製號碼</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-10 pt-6 border-t border-white/10">
+              <p class="text-xs font-bold tracking-widest text-brand-green">
+                誠信代養 · 技術扎根 · 永續共榮
+              </p>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Site Assessment Form -->
+          <div class="lg:col-span-7 p-8 sm:p-10 lg:p-12">
+            <h4 class="text-xl sm:text-2xl font-black text-brand-dark">預約免費實地場勘與健檢</h4>
+            <p class="text-sm text-slate-600 mt-1.5 mb-7">
+              填寫以下基本資訊，游國政總經理與技術團隊將儘速與您聯繫，安排實地評估。
+            </p>
+
+            <form id="booking-form" class="space-y-5" onsubmit="handleBookingSubmit(event)">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="ownerName" class="block text-sm font-bold text-slate-700 mb-1.5">場主 / 聯絡人姓名 <span class="text-rose-500">*</span></label>
+                  <input type="text" id="ownerName" required placeholder="例如：陳先生 / 林場主"
+                    class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand-navy focus:ring-2 focus:ring-brand-navy/20 outline-none transition-all text-sm" />
+                </div>
+
+                <div>
+                  <label for="ownerPhone" class="block text-sm font-bold text-slate-700 mb-1.5">聯絡電話 <span class="text-rose-500">*</span></label>
+                  <input type="tel" id="ownerPhone" required placeholder="例如：0912-345678"
+                    class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand-navy focus:ring-2 focus:ring-brand-navy/20 outline-none transition-all text-sm tabular-nums" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="farmLocation" class="block text-sm font-bold text-slate-700 mb-1.5">牧場所在縣市地區 <span class="text-rose-500">*</span></label>
+                  <select id="farmLocation" required
+                    class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand-navy focus:ring-2 focus:ring-brand-navy/20 outline-none transition-all text-sm bg-white">
+                    <option value="">請選擇牧場地區</option>
+                    <option value="彰化縣">彰化縣</option>
+                    <option value="雲林縣">雲林縣</option>
+                    <option value="嘉義縣市">嘉義縣 / 嘉義市</option>
+                    <option value="台南市">台南市</option>
+                    <option value="高雄市">高雄市</option>
+                    <option value="屏東縣">屏東縣</option>
+                    <option value="南投 / 台中 / 苗栗">南投 / 台中 / 苗栗</option>
+                    <option value="其他地區">其他縣市地區</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="farmType" class="block text-sm font-bold text-slate-700 mb-1.5">牧場型態與大約規模</label>
+                  <input type="text" id="farmType" placeholder="例如：一貫場 1,500 頭 / 肉豬場"
+                    class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand-navy focus:ring-2 focus:ring-brand-navy/20 outline-none transition-all text-sm" />
+                </div>
+              </div>
+
+              <div>
+                <label for="farmNeeds" class="block text-sm font-bold text-slate-700 mb-1.5">合作需求或目前面臨困擾（選填）</label>
+                <textarea id="farmNeeds" rows="3" placeholder="例如：希望洽談全場代養合作、現有團隊缺工交接、或需要環保廢水與設備評估..."
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand-navy focus:ring-2 focus:ring-brand-navy/20 outline-none transition-all text-sm"></textarea>
+              </div>
+
+              <div class="pt-2 flex flex-col sm:flex-row items-center gap-4">
+                <button type="submit" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand-green hover:bg-brand-darkGreen text-white font-bold px-8 py-3.5 rounded-xl shadow-sm transition-all text-base cursor-pointer">
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                  <span>送出實地場勘預約</span>
+                </button>
+                <span class="text-xs text-slate-500">
+                  或直接致電游國政總經理：<strong class="text-brand-navy tabular-nums">0921-099414</strong>
+                </span>
+              </div>
+            </form>
+
+            <!-- Instant Confirmation Message Box (Replaces alert) -->
+            <div id="booking-confirmation" class="hidden mt-6 p-5 rounded-2xl bg-brand-softGreen border border-brand-green/40 text-brand-dark">
+              <div class="flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-full bg-brand-green text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-5 h-5"></i>
+                </div>
+                <div class="space-y-1.5">
+                  <h5 class="font-bold text-base text-brand-dark">已收到您的實地場勘預約申請！</h5>
+                  <p id="confirmation-details" class="text-sm text-slate-700 leading-relaxed"></p>
+                  <p class="text-xs text-slate-600 pt-1">
+                    若您有急迫場勘需求，歡迎直接撥打專線：<a href="tel:0921099414" class="font-bold text-brand-navy underline tabular-nums">0921-099414</a>（游國政 總經理）
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       Footer
+       ========================================================= -->
+  <footer class="bg-slate-900 text-slate-400 py-10 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+      <div class="text-center sm:text-left">
+        <p class="text-white font-bold text-base">旭聯合作顧問有限公司</p>
+        <p class="mt-0.5">Zillion Cooperative Livestock Management Co., Ltd · 彰化縣員林市三橋里合作街114號1樓</p>
+      </div>
+      <div class="text-center sm:text-right">
+        <p class="text-brand-green font-semibold">專業管理 · 誠信代養 · 穩健獲利</p>
+        <p class="mt-0.5">&copy; <span id="current-year"></span> 旭聯合作顧問有限公司 版權所有</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification (for Copy Phone etc.) -->
+  <div id="toast-msg" class="fixed bottom-6 right-6 z-50 hidden items-center gap-2.5 bg-brand-dark text-white px-5 py-3 rounded-2xl shadow-lg border border-white/15 text-sm font-medium transition-all">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-green"></i>
+    <span id="toast-text">已複製聯絡電話</span>
+  </div>
+
+  <!-- =========================================================
+       Interactive JavaScript Logic
+       ========================================================= -->
+  <script>
+    // Initialize Lucide Icons
+    lucide.createIcons();
+
+    // Set Footer Year
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when clicking a link
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Switch Industry Crisis Tabs (Crisis 01 vs Crisis 02)
+    function switchCrisis(tabId) {
+      const panel1 = document.getElementById('panel-crisis1');
+      const panel2 = document.getElementById('panel-crisis2');
+      const btn1 = document.getElementById('btn-crisis1');
+      const btn2 = document.getElementById('btn-crisis2');
+
+      if (tabId === 'crisis1') {
+        panel1.classList.remove('hidden');
+        panel1.classList.add('grid');
+        panel2.classList.add('hidden');
+        panel2.classList.remove('grid');
+
+        btn1.className = 'crisis-tab-btn px-5 py-2.5 rounded-xl text-sm font-bold transition-all bg-brand-navy text-white shadow-xs';
+        btn2.className = 'crisis-tab-btn px-5 py-2.5 rounded-xl text-sm font-bold transition-all text-slate-600 hover:text-brand-navy';
+      } else {
+        panel2.classList.remove('hidden');
+        panel2.classList.add('grid');
+        panel1.classList.add('hidden');
+        panel1.classList.remove('grid');
+
+        btn2.className = 'crisis-tab-btn px-5 py-2.5 rounded-xl text-sm font-bold transition-all bg-brand-navy text-white shadow-xs';
+        btn1.className = 'crisis-tab-btn px-5 py-2.5 rounded-xl text-sm font-bold transition-all text-slate-600 hover:text-brand-navy';
+      }
+    }
+
+    // Authentic Batch Production Data from Presentation (Slide 9)
+    const batchRecords = [
+      {
+        id: '114-summary',
+        category: ['all', '114'],
+        isSummary: true,
+        label: '114年度總結',
+        weanedCount: '3,848',
+        weanedAvgWeight: '6.54',
+        soldCount: '3,568',
+        soldAvgWeight: '35.28',
+        survivalRate: '92.72%',
+        isPerfect: false,
+        note: '全年度 11 批次完整結算實績'
+      },
+      {
+        id: '0108',
+        category: ['all', '114', 'perfect'],
+        isSummary: false,
+        label: '批次 0108',
+        weanedCount: '396',
+        weanedAvgWeight: '6.70',
+        soldCount: '396',
+        soldAvgWeight: '36.36',
+        survivalRate: '100.00%',
+        isPerfect: true,
+        note: '零死淘 · 100% 滿分育成實績'
+      },
+      {
+        id: '0219',
+        category: ['all', '114'],
+        isSummary: false,
+        label: '批次 0219',
+        weanedCount: '388',
+        weanedAvgWeight: '6.20',
+        soldCount: '369',
+        soldAvgWeight: '32.09',
+        survivalRate: '95.10%',
+        isPerfect: false,
+        note: '穩定高育成表現'
+      },
+      {
+        id: '0312',
+        category: ['all', '114'],
+        isSummary: false,
+        label: '批次 0312',
+        weanedCount: '413',
+        weanedAvgWeight: '7.56',
+        soldCount: '408',
+        soldAvgWeight: '31.27',
+        survivalRate: '98.79%',
+        isPerfect: false,
+        note: '離乳均重達 7.56 kg 優異體況'
+      },
+      {
+        id: '0402',
+        category: ['all', '114'],
+        isSummary: false,
+        label: '批次 0402',
+        weanedCount: '251',
+        weanedAvgWeight: '8.07',
+        soldCount: '250',
+        soldAvgWeight: '36.04',
+        survivalRate: '99.60%',
+        isPerfect: false,
+        note: '僅 1 頭損耗 · 接近滿分育成'
+      },
+      {
+        id: '0625',
+        category: ['all', '114', 'perfect'],
+        isSummary: false,
+        label: '批次 0625',
+        weanedCount: '219',
+        weanedAvgWeight: '6.51',
+        soldCount: '219',
+        soldAvgWeight: '37.58',
+        survivalRate: '100.00%',
+        isPerfect: true,
+        note: '零死淘 · 出售均重 37.58 kg 亮眼成績'
+      },
+      {
+        id: '115-summary',
+        category: ['all', '115'],
+        isSummary: true,
+        label: '115年度總結',
+        weanedCount: '3,713',
+        weanedAvgWeight: '6.66',
+        soldCount: '2,786 (已出欄)',
+        soldAvgWeight: '32.72',
+        survivalRate: '95.21%',
+        isPerfect: false,
+        note: '年度平均育成率突破 95.21%'
+      }
+    ];
+
+    function renderBatchTable(filterKey) {
+      const tbody = document.getElementById('batch-table-body');
+      const filtered = batchRecords.filter(row => row.category.includes(filterKey));
+
+      tbody.innerHTML = filtered.map(row => {
+        const rowBg = row.isSummary 
+          ? 'bg-brand-softGreen/50 font-bold text-brand-dark' 
+          : (row.isPerfect ? 'bg-amber-50/40 hover:bg-amber-50/80' : 'hover:bg-slate-50');
+
+        const badgeHtml = row.isPerfect
+          ? `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-brand-green text-white text-xs font-extrabold">${row.survivalRate} ★</span>`
+          : `<span class="font-extrabold ${row.isSummary ? 'text-brand-darkGreen text-base' : 'text-brand-navy'}">${row.survivalRate}</span>`;
+
+        return `
+          <tr class="${rowBg} transition-colors">
+            <td class="py-3.5 px-4 font-bold text-slate-900">
+              ${row.isSummary ? `<span class="px-2.5 py-1 rounded-md bg-brand-navy text-white text-xs">${row.label}</span>` : row.label}
+            </td>
+            <td class="py-3.5 px-4 text-slate-700">${row.weanedCount}</td>
+            <td class="py-3.5 px-4 text-slate-700">${row.weanedAvgWeight}</td>
+            <td class="py-3.5 px-4 text-slate-700">${row.soldCount}</td>
+            <td class="py-3.5 px-4 text-slate-700">${row.soldAvgWeight}</td>
+            <td class="py-3.5 px-4">${badgeHtml}</td>
+            <td class="py-3.5 px-4 text-xs sm:text-sm text-slate-600 font-sans">${row.note}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function filterBatchData(filterKey) {
+      document.querySelectorAll('.batch-filter-btn').forEach(btn => {
+        btn.className = 'batch-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-600 hover:bg-slate-200 transition-all cursor-pointer';
+      });
+      const activeBtn = document.getElementById('filter-' + filterKey);
+      if (activeBtn) {
+        activeBtn.className = 'batch-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brand-navy text-white transition-all cursor-pointer';
+      }
+      renderBatchTable(filterKey);
+    }
+
+    // Initial table render
+    renderBatchTable('all');
+
+    // Toast helper
+    function showToast(message) {
+      const toast = document.getElementById('toast-msg');
+      const toastText = document.getElementById('toast-text');
+      toastText.textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3000);
+    }
+
+    // Copy Phone Number using execCommand fallback for iframe compatibility
+    function copyPhoneNumber() {
+      const phone = '0921-099414';
+      const tempInput = document.createElement('input');
+      tempInput.value = phone;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        document.getElementById('copy-btn-text').textContent = '已複製';
+        showToast('已複製游國政總經理專線：0921-099414');
+        setTimeout(() => {
+          document.getElementById('copy-btn-text').textContent = '複製號碼';
+        }, 2500);
+      } catch (err) {
+        showToast('請撥打專線：0921-099414');
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    // Handle Site Visit Booking Form Submission
+    function handleBookingSubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById('ownerName').value.trim();
+      const phone = document.getElementById('ownerPhone').value.trim();
+      const location = document.getElementById('farmLocation').value;
+      const farmType = document.getElementById('farmType').value.trim() || '未填寫規模';
+
+      const confirmBox = document.getElementById('booking-confirmation');
+      const confirmDetails = document.getElementById('confirmation-details');
+
+      confirmDetails.innerHTML = `感謝 <strong>${name}</strong>（聯絡電話：<span class="tabular-nums font-semibold">${phone}</span>），我們已記錄您位於 <strong>${location}</strong>（${farmType}）的場勘預約需求，將由專人盡快與您聯繫確認實地拜訪時間。`;
+      
+      confirmBox.classList.remove('hidden');
+      showToast('實地場勘預約已送出！');
+      
+      // Scroll smoothly to confirmation message
+      confirmBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  </script>
+</body>
+</html>
